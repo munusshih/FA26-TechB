@@ -22,7 +22,8 @@
     "File 3 description": "Initial system testing outputs",
     "Credit (List out collaborators, tutorials, libraries, references, AI agents used)": "claude",
     "I certify that this submission is my own work and adheres to the course's academic integrity and open source policy.": "Yes",
-    "Anyone's work inspired you at the open classroom?": "n/a"
+    "Anyone's work inspired you at the open classroom?": "n/a",
+    "What did you learn from making this? (max 2000 characters)": ""
   },
   {
     "Timestamp": "9/23/2026 13:48:13",
@@ -47,7 +48,8 @@
     "File 3 description": "A new world! Old Wise struggles to move, but gets every step right. Young Blood is very fast, yet seems to keep running into walls.",
     "Credit (List out collaborators, tutorials, libraries, references, AI agents used)": "Gpt5.6 sol",
     "I certify that this submission is my own work and adheres to the course's academic integrity and open source policy.": "Yes",
-    "Anyone's work inspired you at the open classroom?": "."
+    "Anyone's work inspired you at the open classroom?": ".",
+    "What did you learn from making this? (max 2000 characters)": ""
   },
   {
     "Timestamp": "9/26/2026 17:11:18",
@@ -724,5 +726,31 @@
     "I certify that this submission is my own work and adheres to the course's academic integrity and open source policy.": "Yes",
     "Anyone's work inspired you at the open classroom?": "Students who focused on their personal experiences in and around NYC as a form of mapping was interesting!",
     "What did you learn from making this? (max 2000 characters)": "I learned how difficult and tedious machine-learning is, in simple words it can behave very stupidly without the intelligence of our efforts behind its developments. I feel as though my system feels like a failure as my intelligence system kept focusing on everything but the particular focus of my prompt and main point of analysis. "
+  },
+  {
+    "Timestamp": "11/30/2026 23:20:00",
+    "Email Address": "blix21@pratt.edu",
+    "Your Name (First + Last Name)": "Binjia Li",
+    "What is your section?": "Munus Shih",
+    "Which Module is this?": "Project 3: Alternative Now(s)",
+    "Your Project Name": "A Message to My 10-Years-Ago Self",
+    "Your Project Description (max 2000 characters)": "I made ten concept and in p5.js exploring how AI could help me talk to my younger self through a single sentence, a memory, or a letter with missing parts.",
+    "Is there a web or code component to your project?": "No",
+    "Link 1 Title": "",
+    "Link 1 URL": "",
+    "Link 2 Title": "",
+    "Link 2 URL": "",
+    "Link 3 Title": "",
+    "Link 3 URL": "",
+    "File 1": "/project-media/blix21_pratt_edu/a_message_to_my_10_years_ago_self/file_1.jpg",
+    "File 1 description": "One Sentence Only\nUpload a photo of yourself from 10 years ago.\nAl helps you reflect and refine your message into one sentence.",
+    "File 2": "/project-media/blix21_pratt_edu/a_message_to_my_10_years_ago_self/file_2.jpg",
+    "File 2 description": "What the Child Can Understand\nTranslate your current thoughts into words your\n10-years-ago self could understand.",
+    "File 3": "/project-media/blix21_pratt_edu/a_message_to_my_10_years_ago_self/file_3.jpg",
+    "File 3 description": "The Message That Changes with Age\nOne message, reshaped by Al for different ages (e.g., 12, 15, 18, current self), showing how understanding grows over time.",
+    "Credit (List out collaborators, tutorials, libraries, references, AI agents used)": "Chatgpt",
+    "I certify that this submission is my own work and adheres to the course's academic integrity and open source policy.": "Yes",
+    "Anyone's work inspired you at the open classroom?": "no",
+    "What did you learn from making this? (max 2000 characters)": "I realized that a warning meant to protect my younger self might make him worry. Sometimes I’d rather send a memory that would comfort him."
   }
 ]
