@@ -750,5 +750,31 @@
     "I certify that this submission is my own work and adheres to the course's academic integrity and open source policy.": "Yes",
     "Anyone's work inspired you at the open classroom?": "no",
     "What did you learn from making this? (max 2000 characters)": "I realized that a warning meant to protect my younger self might make him worry. Sometimes I’d rather send a memory that would comfort him."
+  },
+  {
+    "Timestamp": "12/5/2026 3:31:59",
+    "Email Address": "zwang75@pratt.edu",
+    "Your Name (First + Last Name)": "Zhenyi Wang",
+    "What is your section?": "Munus Shih",
+    "Which Module is this?": "Project 3: Alternative Now(s)",
+    "Your Project Name": "Flower Memory",
+    "Your Project Description (max 2000 characters)": "A Flower That Remembers You is an interactive digital garden that transforms personal messages into a growing collection of flowers. Each message is matched with a flower inspired by its emotional tone, so feelings take shape through color, form, and growth. Visitors can explore the garden, select flowers to revisit the messages they hold, and watch the landscape become richer over time. By preserving these small moments, the garden becomes a living record of thoughts, feelings, and experiences—a quiet space that remembers not only what was shared, but the emotions that came with it.",
+    "Is there a web or code component to your project?": "Yes",
+    "Link 1 Title": "Flower Memory",
+    "Link 1 URL": "https://zwangwendy.github.io/FlowerMemory/",
+    "Link 2 Title": "",
+    "Link 2 URL": "",
+    "Link 3 Title": "",
+    "Link 3 URL": "",
+    "File 1": "/project-media/zwang75_pratt_edu/flower_memory/file_1.png",
+    "File 1 description": "Clicking the flower to see memory documentation.",
+    "File 2": "/project-media/zwang75_pratt_edu/flower_memory/file_2.png",
+    "File 2 description": "Select a prompt and type in the feelings.",
+    "File 3": "/project-media/zwang75_pratt_edu/flower_memory/file_3.png",
+    "File 3 description": "A new colored flower grows in the garden.",
+    "Credit (List out collaborators, tutorials, libraries, references, AI agents used)": "ChatGPT, Codex",
+    "I certify that this submission is my own work and adheres to the course's academic integrity and open source policy.": "Yes",
+    "Anyone's work inspired you at the open classroom?": "-",
+    "What did you learn from making this? (max 2000 characters)": "I learned that small visual details can make a digital experience feel personal. Turning messages into flowers gave emotions a visible form, while saving them in a growing garden made each interaction feel lasting. I also learned how important it is to balance that expressive idea with clear, accessible controls so people can focus on the memories the garden holds."
   }
 ]
