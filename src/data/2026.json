@@ -776,5 +776,31 @@
     "I certify that this submission is my own work and adheres to the course's academic integrity and open source policy.": "Yes",
     "Anyone's work inspired you at the open classroom?": "-",
     "What did you learn from making this? (max 2000 characters)": "I learned that small visual details can make a digital experience feel personal. Turning messages into flowers gave emotions a visible form, while saving them in a growing garden made each interaction feel lasting. I also learned how important it is to balance that expressive idea with clear, accessible controls so people can focus on the memories the garden holds."
+  },
+  {
+    "Timestamp": "12/6/2026 15:33:02",
+    "Email Address": "xwang112@pratt.edu",
+    "Your Name (First + Last Name)": "Xiran Wang",
+    "What is your section?": "Munus Shih",
+    "Which Module is this?": "Project 3: Alternative Now(s)",
+    "Your Project Name": "Slowing Down",
+    "Your Project Description (max 2000 characters)": "My project explores what happens when technology and digital devices move away from efficiency and time management to slow down, wander around in nature, and have inner listening. Instead of improving daily productivity, optimising workflows, pushing for outputs, and highly aligning with schedule, my speculative AI and LLM concepts behave as gentle prompts for slowing down, encouraging people to notice their surroundings and their inner thoughts, step outside, keep imperfect reflections, and reconnect with themselves and nature.",
+    "Is there a web or code component to your project?": "Yes",
+    "Link 1 Title": "Slowdown (Live Web Prototype)",
+    "Link 1 URL": "https://xiranwaang08-cloud.github.io/Slow_Down_Programme/",
+    "Link 2 Title": "",
+    "Link 2 URL": "",
+    "Link 3 Title": "",
+    "Link 3 URL": "",
+    "File 1": "/project-media/xwang112_pratt_edu/slowing_down/file_1.jpg",
+    "File 1 description": "Screenshot of my project",
+    "File 2": "/project-media/xwang112_pratt_edu/slowing_down/file_2.jpg",
+    "File 2 description": "Screenshot of my project",
+    "File 3": "/project-media/xwang112_pratt_edu/slowing_down/file_3.png",
+    "File 3 description": " Screenshot of my project",
+    "Credit (List out collaborators, tutorials, libraries, references, AI agents used)": "Gemini, Copilot, Claude for coding, Llama, Qwen2.5-1.5B",
+    "I certify that this submission is my own work and adheres to the course's academic integrity and open source policy.": "Yes",
+    "Anyone's work inspired you at the open classroom?": "Yes. Another student's work about doodling based on prompts from AI inspired me a lot. ",
+    "What did you learn from making this? (max 2000 characters)": "I learned more about how LLM, local AI, and API work together in practice, especially how running a local model keeps user data on the device an forms a more intentional and quieter design practice. Working with browser APIs and a local setup also taught me to keep prompts minimal, respect system boundaries, and explore a calm prototype. "
   }
 ]
