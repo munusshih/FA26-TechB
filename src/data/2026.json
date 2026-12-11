@@ -1036,5 +1036,31 @@
     "I certify that this submission is my own work and adheres to the course's academic integrity and open source policy.": "Yes",
     "Anyone's work inspired you at the open classroom?": "Rebecca",
     "What did you learn from making this? (max 2000 characters)": "The model always kept answering. When my mother handed in an almost blank page, it still gave a confident instruction. Over six drawings, a window became a forest, a circle, a cupcake, and finally a dog. The original photograph and the final drawing share almost nothing, yet each step followed from the one before. Even when the instructions made no sense, we kept looking for meaning in them. The meaning didn't come from the machine. It came from my family trying to understand it. The misunderstanding didn't end the conversation. It became the thing we made together.\n"
+  },
+  {
+    "Timestamp": "12/11/2026 11:53:23",
+    "Email Address": "rdavi176@pratt.edu",
+    "Your Name (First + Last Name)": "Rebecca Davidson",
+    "What is your section?": "Munus Shih",
+    "Which Module is this?": "Project 3: Alternative Now(s)",
+    "Your Project Name": "My Memory Box",
+    "Your Project Description (max 2000 characters)": "My Memory Box is a digital archive of my physical collection of letters and photos. I used two different models running locally on my laptop to transcribe the letters and interpret them. First, Qwen3-VL-8B transcribed my photocopies of the letters and I corrected its readings. I built an interface that serves as a database of the letters and photos I scanned. and used Qwen3.5-9B to read the letters and describe who I am through them. I made this project for myself, as a new way of experiencing my beloved memory box. My photos and letters don't often get looked through, but I wondered what knowledge or evidence of me could me extracted from them. ",
+    "Is there a web or code component to your project?": "Yes",
+    "Link 1 Title": "My Memory Box (but without my personal info)",
+    "Link 1 URL": "https://rdavi176.github.io/memorybox/",
+    "Link 2 Title": "Demo Link",
+    "Link 2 URL": "https://drive.google.com/file/d/1JJ14FmK00bVp9iMbg8_ly5GTHMT2wVd6/view?usp=drive_link",
+    "Link 3 Title": "",
+    "Link 3 URL": "",
+    "File 1": "/project-media/rdavi176_pratt_edu/my_memory_box/file_1.png",
+    "File 1 description": "Landing page and database",
+    "File 2": "/project-media/rdavi176_pratt_edu/my_memory_box/file_2.png",
+    "File 2 description": "Letter transcription",
+    "File 3": "/project-media/rdavi176_pratt_edu/my_memory_box/file_3.png",
+    "File 3 description": "Analysis",
+    "Credit (List out collaborators, tutorials, libraries, references, AI agents used)": "Claude, Qwen3.5-9B, Qwen3-VL",
+    "I certify that this submission is my own work and adheres to the course's academic integrity and open source policy.": "Yes",
+    "Anyone's work inspired you at the open classroom?": "Jiayi ◡̈ ",
+    "What did you learn from making this? (max 2000 characters)": "This project taught me how accessible it is to build really incredible software and run it entirely on my own laptop. Using it to do meaningful \"work\" for me was an inspiring example of what's possible, not only with future technology but with what already exists. It was also an interesting experiment in working with different models and understanding the strengths of each. My first choice for the website, a small 2B model, kept copying and repeating my letters, so I switched to a larger model. I also learned that some tasks were better to rely on code and let the models handle the parts that require interpretation."
   }
 ]
